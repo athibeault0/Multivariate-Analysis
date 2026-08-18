@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ok
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote ok (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=ok
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC CORR data=ok
+
+NOTE: Output dataset written to: /tmp/work/r_fb6526d7d6db4fb5ba9159ed38aec971/work/3f8b746a-aa89-4df4-b2e5-1b9d255e2946/pearson_corr.avro
+NOTE: PROC CORR data=ok
+
+NOTE: Output dataset written to: /tmp/work/r_fb6526d7d6db4fb5ba9159ed38aec971/work/3f8b746a-aa89-4df4-b2e5-1b9d255e2946/pearson_corr.avro

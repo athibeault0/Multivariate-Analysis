@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_corr_means",
+  "source_file": "Homework1.1 and 2.sas",
+  "source_blob_sha": "b6c2103194d95a3edc3d0326e6b04b9da4370ff5",
+  "source_commit": "e36b8aa28083214fffe1d9fa8e3405edd857098a",
+  "notes": "Byte-identical copy -- already self-contained with inline DATALINES (3 rows). PROC MEANS + PROC CORR (correlation and covariance) on derived variables y1, y2."
+}

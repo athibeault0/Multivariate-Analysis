@@ -1,0 +1,104 @@
+
+                             The CANCORR Procedure
+
+                        Canonical Correlation Analysis
+
+                                Adjusted    Approximate       Squared
+           Canonical           Canonical       Standard     Canonical
+         Correlation         Correlation          Error   Correlation
+
+  1        0.858365                   .       0.053727      0.736790
+  2        0.627656                   .       0.123709      0.393952
+
+
+                          Eigenvalues of Inv(E)*H
+                             = CanRsq/(1-CanRsq)
+
+            Eigenvalue    Difference    Proportion    Cumulative
+
+  1        2.7993        2.1492        0.8115        0.8115
+  2        0.6500                      0.1885        1.0000
+
+
+            Test of H0: The canonical correlations in the
+               current row and all that follow are zero
+
+              Likelihood    Approximate
+                   Ratio        F Value    Num DF    Den DF    Pr > F
+
+  1       0.15951780          10.03         6        40    <.0001
+  2       0.60604830           6.83         2        21    0.0052
+
+
+                Multivariate Statistics and F Approximations
+
+                         S=2    M=0    N=9
+
+  Statistic                        Value    F Value    Num DF    Den DF    Pr > F
+
+  Wilks' Lambda              0.15951780      10.03         6        40    <.0001
+  Pillai's Trace             1.13074198       9.11         6        42    <.0001
+  Hotelling-Lawley Trace     3.44928534      11.25         6    24.966    <.0001
+  Roy's Greatest Root        2.79925184      19.59         3        21    <.0001
+
+  NOTE: F Statistic for Roy's Greatest Root is an upper bound.
+
+
+Raw Canonical Coefficients for the Sales
+
+                  sales1          sales2
+growth          0.090192        0.151106
+profit          0.071335       -0.096622
+
+
+Raw Canonical Coefficients for the Test
+
+                     test1           test2
+mechanical        0.175536        0.474038
+abs               0.061189       -0.260012
+math              0.388780       -0.185629
+
+
+Standardized Canonical Coefficients for the Sales
+
+                  sales1          sales2
+growth          0.555679        0.930974
+profit          0.643968       -0.872237
+
+
+Standardized Canonical Coefficients for the Test
+
+                     test1           test2
+mechanical        0.340410        0.919282
+abs               0.142728       -0.606498
+math              0.806556       -0.385102
+
+
+Correlations Between the Sales and Their Canonical Variables
+
+                  sales1          sales2
+growth          0.804497        0.593956
+profit          0.858673       -0.512524
+
+
+Correlations Between the Test and Their Canonical Variables
+
+                     test1           test2
+mechanical        0.604458        0.685901
+abs               0.327755       -0.479207
+math              0.926726       -0.204687
+
+
+Correlations Between the Sales and the Canonical Variables of the Test
+
+                   test1           test2
+growth          0.690552        0.372800
+profit          0.737055       -0.321688
+
+
+Correlations Between the Test and the Canonical Variables of the Sales
+
+                    sales1          sales2
+mechanical        0.518846        0.430510
+abs               0.281334       -0.300777
+math              0.795469       -0.128473

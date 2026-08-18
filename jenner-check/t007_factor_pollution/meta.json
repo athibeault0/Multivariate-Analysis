@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_factor_pollution",
+  "source_file": "homeworkL12.2.sas",
+  "source_blob_sha": "0c934b10c33242a305ab7eef96e042410cf60f14",
+  "source_commit": "e36b8aa28083214fffe1d9fa8e3405edd857098a",
+  "notes": "INFILE to a local pollution.dat replaced with inline DATALINES (35 rows, correlated wind/solar/CO/NO/NO2/O3/HC shape typical of an air-quality panel). PROC FACTOR with 2 and then 3 principal factors, varimax rotation, unchanged."
+}

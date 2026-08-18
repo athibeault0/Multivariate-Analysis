@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_iml_hotelling_swiss",
+  "source_file": "Homework 4.1.sas",
+  "source_blob_sha": "12a379d8b3a703300063004dd606611ef6fcf1b8",
+  "source_commit": "e36b8aa28083214fffe1d9fa8e3405edd857098a",
+  "notes": "Trimmed to the swiss.dat-only portion (Hotelling's T-square via PROC IML + one-at-a-time/Bonferroni/simultaneous confidence intervals); dropped the trailing profile-plot section that referenced a second, unused external nutrient.csv. INFILE replaced with inline DATALINES (25 rows, banknote-measurement shape); second re-read changed to `set swiss;`."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_cancorr_sales",
+  "source_file": "homeworkL13.2.sas",
+  "source_blob_sha": "2e45ee35b3c9095522b66a46dd17a570b77be8f6",
+  "source_commit": "e36b8aa28083214fffe1d9fa8e3405edd857098a",
+  "notes": "INFILE to a local sales.txt replaced with inline DATALINES (25 rows, sales-aptitude-test shape). PROC CANCORR (canonical correlation between sales growth/profit and mechanical/abstract/math test scores) unchanged."
+}
