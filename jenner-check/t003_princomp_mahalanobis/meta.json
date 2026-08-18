@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_princomp_mahalanobis",
+  "source_file": "Homework 2.2.sas",
+  "source_blob_sha": "ada7483216a2ff00c55fcdba509bf6320a645b1e",
+  "source_commit": "e36b8aa28083214fffe1d9fa8e3405edd857098a",
+  "notes": "INFILE to a local parks.dat replaced with inline DATALINES (30 rows, matching the script's hardcoded `/30` in the chi-square quantile calc). PROC PRINCOMP -> Mahalanobis distances -> QQ plot vs chi-square quantiles, plus histograms and scatterplot, unchanged."
+}

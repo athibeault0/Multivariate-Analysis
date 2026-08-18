@@ -1,0 +1,62 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option PS changed to 60.
+NOTE: Option LS changed to 80.
+NOTE: DATA parks
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote parks (30 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINCOMP data=parks
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=1.845068  Proportion=0.9225  Cumulative=0.9225
+NOTE:   Prin2: Eigenvalue=0.154932  Proportion=0.0775  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2
+NOTE:   size            0.707107    0.707107
+NOTE:   visitors        0.707107   -0.707107
+NOTE: Number of Observations: 30
+NOTE: Analysis based on Correlation Matrix
+NOTE: Wrote parkpcresult (30 rows, 4 columns).
+NOTE: ODS plot written: princomp_scree.spec.json
+NOTE: ODS plot written: princomp_scores.spec.json
+NOTE: ODS plot written: princomp_pattern.spec.json
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.
+NOTE: DATA mahal
+
+
+NOTE: Read 30 rows from parkpcresult.
+NOTE: Wrote mahal (30 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=mahal
+
+NOTE: PROC PRINT completed: 30 observations printed, 1 variables
+NOTE: PROC SORT data=mahal
+
+NOTE: Read 30 rows from .
+NOTE: Wrote  (30 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA plotdata
+
+
+NOTE: Read 30 rows from mahal.
+NOTE: Wrote plotdata (30 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GPLOT data=plotdata
+
+NOTE: ODS plot written: gplot_basic.spec.json
+NOTE: PROC UNIVARIATE
+NOTE: PROC UNIVARIATE
+NOTE: PROC SGSCATTER data=parks
+
+NOTE: PROC SGSCATTER output written to: ./ods_output/sgscatter.svg

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_glm_manova_discrim_iris",
+  "source_file": "Homework 5.2.sas",
+  "source_blob_sha": "47ae874de347473e8a2df1c1113fe45e97e827e4",
+  "source_commit": "e36b8aa28083214fffe1d9fa8e3405edd857098a",
+  "notes": "INFILE to a local iris.csv replaced with inline DATALINES (24 rows, 8 per class, public iris measurement shape). Second INFILE re-read of the same file changed to `set iris;` (same data, no behavior change). PROC GLM + MANOVA + DISCRIM + contrasts unchanged."
+}
